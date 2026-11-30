@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { FaqItem } from "@/components/cards";
 import { PageIntro, PageShell, Section } from "@/components/page-shell";
-import { faqs, plan } from "@/components/site-content";
+import { faqs, plan, yearlyPlan } from "@/components/site-content";
 import { WaitlistForm } from "@/components/waitlist-form";
 
 export const metadata: Metadata = {
@@ -51,7 +51,7 @@ export default function Pricing() {
       <Section>
         <div className="grid gap-6 lg:grid-cols-2">
           <PlanCard title="Monthly" price={`$${plan.monthly}`} per="a month" note="Cancel any time from the app." href={monthlyUrl} />
-          <PlanCard title="Yearly" price={`$${plan.yearly}`} per="a year" note="Two months free compared with monthly." href={yearlyUrl} />
+          <PlanCard title="Yearly" price={`$${plan.yearly}`} per="a year" note={`$${yearlyPlan.perMonth} a month, paid once a year. That is $${yearlyPlan.saving} less than twelve monthly payments.`} href={yearlyUrl} />
         </div>
         <ul className="mt-10 grid gap-3 sm:grid-cols-2">
           {included.map((line) => (

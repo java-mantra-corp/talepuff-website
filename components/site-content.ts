@@ -8,12 +8,22 @@ export const SUPPORT_EMAIL = "hello@talepuff.com";
 export const APP_SCHEME = "talepuff://";
 
 export const plan = {
-  monthly: 9.99,
-  yearly: 79.99,
+  monthly: 6.99,
+  yearly: 69.99,
   trialDays: 14,
   children: 4,
   cubes: 2,
   newStoriesPerChildPerNight: 3,
+} as const;
+
+/**
+ * What the yearly plan comes to, worked out from the two prices above rather than typed,
+ * so the page cannot promise a saving the prices do not give. (It once said "two months
+ * free" beside prices that made it four.)
+ */
+export const yearlyPlan = {
+  perMonth: (plan.yearly / 12).toFixed(2),
+  saving: (plan.monthly * 12 - plan.yearly).toFixed(2),
 } as const;
 
 export const storytellers = [
