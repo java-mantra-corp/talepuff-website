@@ -48,9 +48,14 @@ export default function PrivacyForParents() {
                 <td>They are your family&rsquo;s library. Stories not played for 12 months are tidied away, except favourites and the latest episode of a series</td>
               </tr>
               <tr>
-                <td>Your child&rsquo;s profile: first name, age, storyteller</td>
+                <td>Your child&rsquo;s profile: first name, age, storyteller, the land their stories happen in and, if you say, she, he or they</td>
                 <td>Until you remove the child</td>
-                <td>Every story is written for that age</td>
+                <td>Every story is written for that age, and is about your child by name</td>
+              </tr>
+              <tr>
+                <td>The friends your child meets in stories and the keepsakes they bring home</td>
+                <td>Until you remove the child</td>
+                <td>So that a friend remembers them the next night. The storyteller makes these up; they are not things your child said</td>
               </tr>
               <tr>
                 <td>After you close the account</td>
@@ -65,7 +70,7 @@ export default function PrivacyForParents() {
           </p>
           <h2>Who sees your child&rsquo;s words</h2>
           <p>
-            The request is sent to an AI provider to be transcribed and to write the story, under a contract that forbids using it to train their models. No advertising company ever sees it. Nobody at Talepuff reads requests unless you ask us to look into a problem.
+            The request is sent to an AI provider to be transcribed and to write the story, together with your child&rsquo;s first name so that the story can be about them, under a contract that forbids using either to train their models. No advertising company ever sees it. Nobody at Talepuff reads requests unless you ask us to look into a problem.
           </p>
           <h2>What is checked</h2>
           <p>

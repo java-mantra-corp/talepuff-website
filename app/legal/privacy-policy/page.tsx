@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "Privacy policy", alternates: { canon
 
 export default function PrivacyPolicy() {
   return (
-    <LegalDoc title="Privacy policy" effective="19 September 2026 (version 2026-09-19)">
+    <LegalDoc title="Privacy policy" effective="6 December 2026 (version 2026-12-06)">
       <p>
         This policy explains what Java Mantra Corp (&ldquo;Talepuff&rdquo;, &ldquo;we&rdquo;) collects when you use the Talepuff cube, the Talepuff app and talepuff.com, why, and what you can do about it. The plain-words summary for parents is at /privacy and is part of this policy.
       </p>
@@ -16,10 +16,11 @@ export default function PrivacyPolicy() {
       <h2>2. What we collect</h2>
       <ul>
         <li><strong>Account:</strong> your email address and a password we store only as a hash.</li>
-        <li><strong>Child profile:</strong> a first name or nickname, an age, a time zone and a chosen storyteller. We never ask for a surname, a photo, a birthday or a location.</li>
+        <li><strong>Child profile:</strong> a first name or nickname, an age, a time zone, a chosen storyteller, the land their stories happen in and, only if you choose to tell us, whether stories should call them she, he or they. We never ask for a surname, a photo, a birthday or a location.</li>
         <li><strong>Requests:</strong> the words a child says after pressing the button, produced by transcribing up to eight seconds of audio. The audio itself is discarded after transcription and is never stored.</li>
         <li><strong>Stories:</strong> the text, title and narration we generate in response, kept as your family&rsquo;s library.</li>
-        <li><strong>Device data:</strong> the cube&rsquo;s serial, firmware version and when it was last online.</li>
+        <li><strong>A child&rsquo;s story world:</strong> the made-up friends a child meets in their stories and the small keepsakes they bring home, which the storyteller remembers from one night to the next. These are written by the storyteller. They are not things your child said.</li>
+        <li><strong>Device data:</strong> the cube&rsquo;s serial, firmware version, when it was last online, and the name you give it, if you give it one.</li>
         <li><strong>Preferences:</strong> your family&rsquo;s settings: music, sleep sounds, whether stories of faith are told, and which version of the terms you accepted.</li>
         <li><strong>Payment:</strong> handled by our payment provider; we receive the plan status and the last four digits of a card, never the number.</li>
         <li><strong>Website:</strong> if you join the waitlist, your email address. We use privacy-respecting analytics without cookies.</li>
@@ -37,7 +38,7 @@ export default function PrivacyPolicy() {
       </ul>
       <h2>5. Who we share it with</h2>
       <p>
-        Requests and story text are processed by an AI service provider under terms that forbid using them to train models. Narration audio is stored with a cloud storage provider. Payments are processed by our payment provider. Each is bound by contract to use the data only to provide the service to us. We share data with nobody else, except where the law requires.
+        Requests, story text and your child&rsquo;s first name are processed by an AI service provider under terms that forbid using them to train models. The first name is sent so that a story can be told about your child by name and so the storyteller can say it aloud. Narration audio is stored with a cloud storage provider. Payments are processed by our payment provider. Each is bound by contract to use the data only to provide the service to us. We share data with nobody else, except where the law requires.
       </p>
       <h2>6. How long we keep it</h2>
       <ul>
