@@ -98,7 +98,7 @@ export default function Home() {
       <Section tone="raised">
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Five storytellers. Your child picks one by ear.</h2>
         <p className="mt-4 max-w-2xl text-lg text-muted">
-          Hold the button and the cube auditions each voice with a few lines. Hold again to keep the one your child likes. Change it any time from the app.
+          Press the small storyteller button and the cube plays each voice in turn, a few lines each. Stop on the one your child likes and the cube keeps it. Change it any time from the app.
         </p>
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {storytellers.map((s) => (

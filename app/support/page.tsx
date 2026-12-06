@@ -25,7 +25,7 @@ const fixes = [
   },
   {
     title: "I want a different voice",
-    body: "Hold the button on the cube to audition storytellers, or change it in the app under the child's profile. The change takes effect on the next story.",
+    body: "Press the small storyteller button on the front of the cube: the first press plays the voice you have now, and each press after that plays the next one. Stop pressing when you hear the one you like, or hold the button for three seconds, and the cube keeps it. The button does nothing while a story is playing, so stop the story first. You can also change the storyteller in the app, on the Storytellers tab. The new voice tells the next new story; a story told before keeps the voice that told it.",
   },
   {
     title: "Nothing plays at all",

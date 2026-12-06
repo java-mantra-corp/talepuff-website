@@ -69,7 +69,7 @@ export const steps = [
   },
   {
     title: "Press again to stop",
-    body: "One touch pauses everything, and the storyteller says goodnight. No menus, no screen, no volume wars.",
+    body: "One touch stops the story, and the storyteller says all done. No menus, no screen, no volume wars.",
   },
 ] as const;
 
