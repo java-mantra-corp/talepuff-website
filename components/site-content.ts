@@ -158,4 +158,5 @@ export const legalLinks = [
   { href: "/legal/terms", label: "Terms" },
   { href: "/legal/privacy-policy", label: "Privacy policy" },
   { href: "/legal/returns", label: "Returns" },
+  { href: "/legal/delete-account", label: "Delete your account" },
 ] as const;
