@@ -34,7 +34,7 @@ function PlanCard({ title, price, per, note, href }: { title: string; price: str
 
 export default function Pricing() {
   const included = [
-    `Up to ${plan.children} children, each with their own age, storyteller and library`,
+    `Up to ${plan.children} children, each with their own age, voice and library`,
     `Up to ${plan.cubes} cubes on one plan, for two bedrooms or two homes`,
     `${plan.newStoriesPerChildPerNight} new stories per child every night`,
     "Unlimited replays of every story ever told",

@@ -13,7 +13,7 @@ const outfit = Outfit({
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://www.talepuff.com";
 const TITLE = "Talepuff | A bedtime story cube. No screen.";
 const DESCRIPTION =
-  "Press the button, say what you'd like, and a storyteller begins. Talepuff makes a new bedtime story for your child every night, checked before it is spoken, with no screen and a microphone that only listens when pressed.";
+  "Press the button, say what you'd like, and a story begins. Talepuff makes a new bedtime story for your child every night, checked before it is spoken, with no screen and a microphone that only listens when pressed.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

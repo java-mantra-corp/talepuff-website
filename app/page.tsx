@@ -42,7 +42,7 @@ export default function Home() {
               <span className="text-accent">Story.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg text-muted sm:text-xl">
-              Your child presses the top, says what they would like, and a storyteller begins. A new story every night, made for their age, with no screen and a microphone that only listens when pressed.
+              Your child presses the top, says what they would like, and a story begins. A new story every night, made for their age, with no screen and a microphone that only listens when pressed.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Button href="/pricing#waitlist">Join the waitlist</Button>
@@ -57,7 +57,7 @@ export default function Home() {
           <div className="relative">
             <Cube />
             <p className="mt-2 text-center text-lg font-medium text-text/90">&ldquo;A story about a dragon who is scared of the dark.&rdquo;</p>
-            <p className="mt-1 text-center text-sm text-muted">Grandpa Oak clears his throat…</p>
+            <p className="mt-1 text-center text-sm text-muted">A story is on its way…</p>
           </div>
         </div>
       </section>
@@ -96,9 +96,9 @@ export default function Home() {
 
       {/* Storytellers */}
       <Section tone="raised">
-        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Five storytellers. Your child picks one by ear.</h2>
+        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Five voices. Your child picks one by ear.</h2>
         <p className="mt-4 max-w-2xl text-lg text-muted">
-          Press the small storyteller button and the cube plays each voice in turn, a few lines each. Stop on the one your child likes and the cube keeps it. Change it any time from the app.
+          Press the small button on the front and the cube plays each voice in turn, a short sample each. Stop on the one your child likes and the cube keeps it. Change it any time from the app.
         </p>
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {storytellers.map((s) => (

@@ -48,14 +48,9 @@ export default function PrivacyForParents() {
                 <td>They are your family&rsquo;s library. Stories not played for 12 months are tidied away, except favourites and the latest episode of a series</td>
               </tr>
               <tr>
-                <td>Your child&rsquo;s profile: first name, age, storyteller, the land their stories happen in and, if you say, she, he or they</td>
+                <td>Your child&rsquo;s profile: first name, age, chosen voice and, if you said so in the app, she, he or they</td>
                 <td>Until you remove the child</td>
-                <td>Every story is written for that age, and is about your child by name</td>
-              </tr>
-              <tr>
-                <td>The friends your child meets in stories and the keepsakes they bring home</td>
-                <td>Until you remove the child</td>
-                <td>So that a friend remembers them the next night. The storyteller makes these up; they are not things your child said</td>
+                <td>Every story is written for that age. The name keeps each child&rsquo;s library apart; a story does not use it unless your child says it in the request</td>
               </tr>
               <tr>
                 <td>After you close the account</td>
@@ -66,15 +61,15 @@ export default function PrivacyForParents() {
           </table>
           <h2>Consent, because it is your child</h2>
           <p>
-            Before the first story you give consent in the app, once, with your account. You can withdraw it in the app at any time; the cube then declines new stories until consent is given again. This is how Talepuff meets the Children&rsquo;s Online Privacy Protection Act (COPPA) in the United States. We collect only what a story needs: a first name, an age and the request itself.
+            Before the first story you give consent in the app, once, with your account. You can withdraw it in the app at any time; the cube then declines new stories until consent is given again. This is how Talepuff meets the Children&rsquo;s Online Privacy Protection Act (COPPA) in the United States. We collect only what a story and a family&rsquo;s library need: a first name, an age and the request itself.
           </p>
           <h2>Who sees your child&rsquo;s words</h2>
           <p>
-            The request is sent to an AI provider to be transcribed and to write the story, together with your child&rsquo;s first name so that the story can be about them, under a contract that forbids using either to train their models. No advertising company ever sees it. Nobody at Talepuff reads requests unless you ask us to look into a problem.
+            The request is sent to an AI provider to be transcribed and to write the story, together with your child&rsquo;s age, under a contract that forbids using it to train their models. The story is written without your child&rsquo;s first name, unless they say it to the cube. No advertising company ever sees it. Nobody at Talepuff reads requests unless you ask us to look into a problem.
           </p>
           <h2>What is checked</h2>
           <p>
-            Every request and every story passes five layers of checks before a word is spoken: on what was asked, on what was written, sentence by sentence as it is read, on the rules each storyteller keeps, and a last check on the voice itself. If a request should not be a story, the storyteller says so politely and offers something else. You can see the request in the app.
+            Every request and every story passes five layers of checks before a word is spoken: on what was asked, on what was written, sentence by sentence as it is read, on the rules every story keeps, and a last check on the voice itself. If a request should not be a story, the cube says so and asks for another idea. You can see the request in the app.
           </p>
           <h2>Deleting everything</h2>
           <p>

@@ -9,7 +9,7 @@ export function SiteFooter() {
         <div>
           <BrandLockup className="text-text" face="#0b1026" />
           <p className="mt-4 max-w-xs text-sm text-muted">
-            A bedtime story cube for children. No screen, one big button, a storyteller who knows their name.
+            A bedtime story cube for children. No screen, one big button, a new story every night.
           </p>
         </div>
         <div className="text-sm">

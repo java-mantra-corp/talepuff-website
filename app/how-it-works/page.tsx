@@ -13,7 +13,7 @@ const setup = [
   { title: "Scan the card in the box", body: "The app reads the cube's serial and its one-time code. Nothing to type." },
   { title: "Plug the cube in", body: "In about half a minute its light pulses and it says it is ready to be set up." },
   { title: "Pick your Wi-Fi", body: "The app shows the networks the cube can see. Choose yours and type the password once. The cube keeps it; your phone does not." },
-  { title: "Hand it over", body: "The cube says \"I'm online\", then asks your child their name. That is the whole setup." },
+  { title: "Add your child", body: "In the app, give a first name and an age. Then hand the cube over. That is the whole setup." },
 ];
 
 export default function HowItWorks() {
@@ -47,10 +47,10 @@ export default function HowItWorks() {
         <h2 className="text-3xl font-bold tracking-tight">What happens in the two seconds before the story</h2>
         <div className="prose-tp mt-6 max-w-3xl">
           <p>
-            The cube sends your child&rsquo;s eight seconds of speech to Talepuff&rsquo;s servers, where it is turned into words and the recording is discarded. The words are checked. A story is written for that request, for your child&rsquo;s age and in the storyteller&rsquo;s style, and it is checked again, sentence by sentence, before the voice reads it. The first sentence usually arrives in two to three seconds; the rest follows as it is spoken.
+            The cube sends your child&rsquo;s eight seconds of speech to Talepuff&rsquo;s servers, where it is turned into words and the recording is discarded. The words are checked. A story is written for that request, for your child&rsquo;s age and in the style of the voice they chose, and it is checked again, sentence by sentence, before the voice reads it. The first sentence usually arrives in two to three seconds; the rest follows as it is spoken.
           </p>
           <p>
-            Every story is kept in your family&rsquo;s library. Ask for &ldquo;the one about the dragon&rdquo; tomorrow and the cube plays it back, for free and instantly. Every story also ends on a small choice for tomorrow, two ways it could go, and the next night begins wherever your child decided.
+            Every story is kept in your family&rsquo;s library. Ask for &ldquo;the one about the dragon&rdquo; tomorrow and the cube plays it back, for free and instantly. Each story is whole: it ends with &ldquo;The end&rdquo;, and the next night begins with whatever your child asks for.
           </p>
           <p>
             The cube needs your home Wi-Fi for every story, new or replayed: stories are kept in your library on Talepuff&rsquo;s servers, and none are stored on the cube. If your internet is down, the cube cannot tell a story until it is back. If our own story maker has trouble while your internet is fine, the cube plays a story from your library, or one of a few ready-made ones, instead.
@@ -58,7 +58,7 @@ export default function HowItWorks() {
         </div>
       </Section>
       <Section>
-        <h2 className="text-3xl font-bold tracking-tight">The storytellers</h2>
+        <h2 className="text-3xl font-bold tracking-tight">The voices</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {storytellers.map((s) => (
             <StorytellerCard key={s.name} {...s} />

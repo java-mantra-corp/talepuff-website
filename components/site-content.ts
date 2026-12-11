@@ -26,30 +26,37 @@ export const yearlyPlan = {
   saving: (plan.monthly * 12 - plan.yearly).toFixed(2),
 } as const;
 
+/**
+ * THE FIVE VOICES. Since the plain owl (December 2026) they are voices, not people: a
+ * voice has a sound and a kind of story it reads, and no person's name, no "I" and no
+ * likes of its own. The names are the ones the service gives the app and the cube
+ * (StoryCube config/personas.yaml, `plain_name`): change them there first. `likes` is
+ * kept as the field's name for the cards; it holds the kind of story the voice reads.
+ */
 export const storytellers = [
   {
-    name: "Grandpa Oak",
-    voice: "Slow, warm and a little gravelly",
+    name: "The Oak voice",
+    voice: "Deep and slow",
     likes: "Woodland animals, patient heroes, stories that end by a fire",
   },
   {
-    name: "Nana Willow",
-    voice: "Gentle and musical",
-    likes: "Kind witches, gardens, lullaby endings",
+    name: "The Willow voice",
+    voice: "Soft and slow",
+    likes: "Gardens, kitchens, moonlit places, lullaby endings",
   },
   {
-    name: "Captain Barnaby",
-    voice: "Booming, then a whisper for the good bit",
-    likes: "Ships, maps, treasure that turns out to be friends",
+    name: "The Harbour voice",
+    voice: "Bold and cheerful",
+    likes: "Ships, maps, islands, and a harbour at the end",
   },
   {
-    name: "Pip the Fairy",
-    voice: "Quick and bright",
-    likes: "Tiny adventures, talking teacups, giggles",
+    name: "The Bell voice",
+    voice: "Light and quick",
+    likes: "Tiny heroes, talking teacups, giggles",
   },
   {
-    name: "Sunny Sage",
-    voice: "Calm and clear",
+    name: "The Sunny voice",
+    voice: "Clear and bright",
     likes: "Space, dinosaurs, how things work, then sleep",
   },
 ] as const;
@@ -64,12 +71,12 @@ export const steps = [
     body: "\"A story about a dragon who is scared of the dark.\" Eight seconds, in your child's own words.",
   },
   {
-    title: "A storyteller begins",
-    body: "A story made just for that request, for your child's age, in a voice they chose. About two minutes long, and it ends with sleep.",
+    title: "A story begins",
+    body: "A story made just for that request, for your child's age, in a voice they chose. About two minutes long, and it winds down to a quiet ending.",
   },
   {
     title: "Press again to stop",
-    body: "One touch stops the story, and the storyteller says all done. No menus, no screen, no volume wars.",
+    body: "One touch stops the story. No menus, no screen, no volume wars.",
   },
 ] as const;
 
@@ -84,7 +91,7 @@ export const promises = [
   },
   {
     title: "Checked before it is spoken",
-    body: "Five layers of checks stand between a request and a story: on what was asked, on what was written, and on the rules each storyteller keeps.",
+    body: "Five layers of checks stand between a request and a story: on what was asked, on what was written, and on the rules every story keeps.",
   },
   {
     title: "The microphone is a button, not a bug",
@@ -96,7 +103,7 @@ export const promises = [
   },
   {
     title: "You are in charge",
-    body: "The app shows what your child asked for, lets you change the storyteller, and deletes everything the moment you say so.",
+    body: "The app shows what your child asked for, lets you change the voice, and deletes everything the moment you say so.",
   },
 ] as const;
 
@@ -115,23 +122,23 @@ export const faqs = [
   },
   {
     q: "What if my child asks for something they shouldn't hear?",
-    a: "The storyteller politely declines and offers something else. Every request and every story passes checks before a word is spoken, and every refusal is reviewed by a person.",
+    a: "The cube says that idea is not one for bedtime and asks for another. Every request and every story passes checks before a word is spoken, and every refusal is reviewed by a person.",
   },
   {
     q: "What if my child asks for Spider-Man, Elsa or Chhota Bheem?",
-    a: "Those characters belong to their own storytellers, and Talepuff does not reproduce them. The storyteller says so in one warm sentence, then tells an original story in the same spirit: a hero who climbs walls, a queen whose magic makes snow, a strong village boy who protects his friends.",
+    a: "Those characters belong to their own storytellers, and Talepuff does not reproduce them. The cube says so in one sentence, then tells an original story in the same spirit: a hero who climbs walls, a queen whose magic makes snow, a strong village boy who protects his friends.",
   },
   {
     q: "What about Hanuman, Krishna or Noah?",
-    a: "Figures of faith are never given made-up adventures. The storyteller tells one of that tradition's own well-known stories, faithfully, and says where it comes from. You can turn stories of faith off in the app if you would rather tell them yourself.",
+    a: "Figures of faith are never given made-up adventures. The cube tells one of that tradition's own well-known stories, faithfully, and says where it comes from. You can turn stories of faith off in the app if you would rather tell them yourself.",
   },
   {
-    q: "Why does every story end with a choice?",
-    a: "Because a child with a decision to make comes back. Each story leaves one small door open for tomorrow and offers two ways it could go. The next night your child says which, and the story begins there.",
+    q: "Does it remember my child, or talk with them?",
+    a: "No. It makes a story from what is asked that night and from the age you set, reads it, and says \u201cThe end.\u201d It does not chat, it is not a character with a name or feelings, and nothing about your child is carried from one night\u2019s story into the next. Stories already told stay in your family\u2019s library, to be played again.",
   },
   {
     q: "Can two children share one cube?",
-    a: "Yes. Each child has a profile with their own age, storyteller and library. The cube asks who it is talking to.",
+    a: "Yes. Each child has a profile with their own age, voice and library. The cube asks which child is listening.",
   },
   {
     q: "What does the plan include?",
@@ -139,7 +146,7 @@ export const faqs = [
   },
   {
     q: "What happens if I stop paying?",
-    a: "The cube keeps working. Every story it has already told stays, and playing one is free forever \u2014 your child presses the button and says \u201cagain\u201d, or names it: \u201cthe one about the dragon\u201d. Only new stories pause until there is a plan again, and the cube says so kindly and offers an old favourite by name rather than going quiet.",
+    a: "The cube keeps working. Every story it has already told stays, and playing one is free forever \u2014 your child presses the button and says \u201cagain\u201d, or names it: \u201cthe one about the dragon\u201d. Only new stories pause until there is a plan again, and the cube says so and offers a story it already has, by name, rather than going quiet.",
   },
   {
     q: "Can I delete everything?",
