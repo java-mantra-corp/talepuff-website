@@ -103,7 +103,7 @@ export const promises = [
 export const faqs = [
   {
     q: "Does it need Wi-Fi?",
-    a: "Yes. Stories are made on Talepuff's servers, never on the cube, so the cube needs your home Wi-Fi. Setup takes about two minutes in the app. If the internet is down, the cube still tells a small set of stories it keeps on board.",
+    a: "Yes, for every story. Stories are made and kept on Talepuff's servers, never on the cube, so the cube needs your home Wi-Fi to tell a new story or to replay an old one. Setup takes about two minutes in the app. If the internet is down, the cube cannot tell a story until it is back.",
   },
   {
     q: "Is it listening all the time?",

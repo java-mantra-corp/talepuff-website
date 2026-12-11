@@ -62,7 +62,7 @@ export default function Pricing() {
           ))}
         </ul>
         <p className="mt-8 max-w-2xl text-sm text-muted">
-          When a trial ends without a plan, the cube keeps working: replays and the stories it carries on board continue, and only new stories pause. The cube says &ldquo;ask a grown-up to keep the stories coming&rdquo; and nothing else changes.
+          When a trial ends without a plan, the cube keeps working: every story already in your library still plays, and only new stories pause. The cube says so in a sentence, and on the first days after that it adds a short note for the grown-ups, once a day. It never asks your child to do anything about it.
         </p>
       </Section>
       <Section tone="raised">

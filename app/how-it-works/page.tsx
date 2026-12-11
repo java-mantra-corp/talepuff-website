@@ -53,7 +53,7 @@ export default function HowItWorks() {
             Every story is kept in your family&rsquo;s library. Ask for &ldquo;the one about the dragon&rdquo; tomorrow and the cube plays it back, for free and instantly. Every story also ends on a small choice for tomorrow, two ways it could go, and the next night begins wherever your child decided.
           </p>
           <p>
-            If the internet is down, the cube has a small set of stories on board and tells one of those, so bedtime never depends on your router.
+            The cube needs your home Wi-Fi for every story, new or replayed: stories are kept in your library on Talepuff&rsquo;s servers, and none are stored on the cube. If your internet is down, the cube cannot tell a story until it is back. If our own story maker has trouble while your internet is fine, the cube plays a story from your library, or one of a few ready-made ones, instead.
           </p>
         </div>
       </Section>
