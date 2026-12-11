@@ -69,7 +69,7 @@ export default function PrivacyForParents() {
           </p>
           <h2>What is checked</h2>
           <p>
-            Every request and every story passes five layers of checks before a word is spoken: on what was asked, on what was written, sentence by sentence as it is read, on the rules every story keeps, and a last check on the voice itself. If a request should not be a story, the cube says so and asks for another idea. You can see the request in the app.
+            Every request and every story passes five layers of checks before a word is spoken: on what was asked, on what was written, sentence by sentence as it is read, on the rules every story keeps, and a last check on the voice itself. If a request should not be a story, the cube says so and asks for another idea.
           </p>
           <h2>Deleting everything</h2>
           <p>

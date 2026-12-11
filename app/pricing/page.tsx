@@ -38,8 +38,7 @@ export default function Pricing() {
     `Up to ${plan.cubes} cubes on one plan, for two bedrooms or two homes`,
     `${plan.newStoriesPerChildPerNight} new stories per child every night`,
     "Unlimited replays of every story ever told",
-    "Stories that continue as series when a child asks what happened next",
-    "The parent app: what was asked, what was told, one-tap deletion",
+    "The parent app: every story that was told, each child's voice, and deletion when you say so",
   ];
   return (
     <PageShell>

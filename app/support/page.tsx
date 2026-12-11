@@ -21,7 +21,7 @@ const fixes = [
   },
   {
     title: "It heard something else than what my child said",
-    body: "Speak after the chime, within eight seconds, from within a metre or so. Background noise from a television is the usual cause. The app shows what was heard.",
+    body: "Speak after the chime, within eight seconds, from within a metre or so. Background noise from a television is the usual cause. The app does not show a child's words; to see what the cube heard, open Settings in the app, then Privacy and consent, and have your child's requests emailed to you.",
   },
   {
     title: "I want a different voice",

@@ -103,7 +103,7 @@ export const promises = [
   },
   {
     title: "You are in charge",
-    body: "The app shows what your child asked for, lets you change the voice, and deletes everything the moment you say so.",
+    body: "The app lists every story your child has heard, lets you change the voice, and deletes everything the moment you say so. It never shows what your child said; ask in the app and we email that to you.",
   },
 ] as const;
 
