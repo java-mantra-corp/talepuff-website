@@ -65,7 +65,7 @@ export default function PrivacyForParents() {
           </p>
           <h2>Who sees your child&rsquo;s words</h2>
           <p>
-            The request is sent to an AI provider to be transcribed and to write the story, together with your child&rsquo;s age, under a contract that forbids using it to train their models. The story is written without your child&rsquo;s first name, unless they say it to the cube. No advertising company ever sees it. Nobody at Talepuff reads requests unless you ask us to look into a problem.
+            The request is sent to an AI provider to be transcribed and to write the story, together with your child&rsquo;s age, under a contract that forbids using it to train their models. The story is written without your child&rsquo;s first name, unless they say it to the cube. No advertising company ever sees it. Nobody at Talepuff reads requests unless you ask us to look into a problem. If you write to our support chat, the assistant that answers you runs at an AI provider too; to answer, it can look up your child&rsquo;s first name, age and chosen voice, and never what your child asked for.
           </p>
           <h2>What is checked</h2>
           <p>
