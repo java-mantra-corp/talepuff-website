@@ -64,7 +64,7 @@ export const storytellers = [
 export const steps = [
   {
     title: "Press the top",
-    body: "The whole top of the cube is the button. A small chime says the cube is listening.",
+    body: "Press the top of the owl's head: that is the button. A small chime says the owl is listening.",
   },
   {
     title: "Say what you'd like",
@@ -83,7 +83,7 @@ export const steps = [
 export const promises = [
   {
     title: "No screen, ever",
-    body: "There is nothing to look at. The cube is a button, a light and a voice, which is exactly what bedtime needs.",
+    body: "There is nothing to look at. The owl is a button, a light and a voice, which is exactly what bedtime needs.",
   },
   {
     title: "Made for your child",
@@ -110,7 +110,7 @@ export const promises = [
 export const faqs = [
   {
     q: "Does it need Wi-Fi?",
-    a: "Yes, for every story. Stories are made and kept on Talepuff's servers, never on the cube, so the cube needs your home Wi-Fi to tell a new story or to replay an old one. Setup takes about two minutes in the app. If the internet is down, the cube cannot tell a story until it is back.",
+    a: "Yes, for every story. Stories are made and kept on Talepuff's servers, never on the owl, so the owl needs your home Wi-Fi to tell a new story or to replay an old one. Setup takes about two minutes in the app. If the internet is down, the owl cannot tell a story until it is back.",
   },
   {
     q: "Is it listening all the time?",
@@ -122,31 +122,31 @@ export const faqs = [
   },
   {
     q: "What if my child asks for something they shouldn't hear?",
-    a: "The cube says that idea is not one for bedtime and asks for another. Every request and every story passes checks before a word is spoken, and every refusal is reviewed by a person.",
+    a: "The owl says that idea is not one for bedtime and asks for another. Every request and every story passes checks before a word is spoken, and every refusal is reviewed by a person.",
   },
   {
     q: "What if my child asks for Spider-Man, Elsa or Chhota Bheem?",
-    a: "Those characters belong to their own storytellers, and Talepuff does not reproduce them. The cube says so in one sentence, then tells an original story in the same spirit: a hero who climbs walls, a queen whose magic makes snow, a strong village boy who protects his friends.",
+    a: "Those characters belong to their own storytellers, and Talepuff does not reproduce them. The owl says so in one sentence, then tells an original story in the same spirit: a hero who climbs walls, a queen whose magic makes snow, a strong village boy who protects his friends.",
   },
   {
     q: "What about Hanuman, Krishna or Noah?",
-    a: "Figures of faith are never given made-up adventures. The cube tells one of that tradition's own well-known stories, faithfully, and says where it comes from. You can turn stories of faith off in the app if you would rather tell them yourself.",
+    a: "Figures of faith are never given made-up adventures. The owl tells one of that tradition's own well-known stories, faithfully, and says where it comes from. You can turn stories of faith off in the app if you would rather tell them yourself.",
   },
   {
     q: "Does it remember my child, or talk with them?",
     a: "No. It makes a story from what is asked that night and from the age you set, reads it, and says \u201cThe end.\u201d It does not chat, it is not a character with a name or feelings, and nothing about your child is carried from one night\u2019s story into the next. Stories already told stay in your family\u2019s library, to be played again.",
   },
   {
-    q: "Can two children share one cube?",
-    a: "Yes. Each child has a profile with their own age, voice and library. The cube asks which child is listening.",
+    q: "Can two children share one owl?",
+    a: "Yes. Each child has a profile with their own age, voice and library. The owl asks which child is listening.",
   },
   {
     q: "What does the plan include?",
-    a: `New stories every night, up to ${plan.newStoriesPerChildPerNight} per child, for up to ${plan.children} children and ${plan.cubes} cubes on one family plan. Replays are always free. The first ${plan.trialDays} days are on us, starting from the first story.`,
+    a: `New stories every night, up to ${plan.newStoriesPerChildPerNight} per child, for up to ${plan.children} children and ${plan.cubes} owls on one family plan. Replays are always free. The first ${plan.trialDays} days are on us, starting from the first story.`,
   },
   {
     q: "What happens if I stop paying?",
-    a: "The cube keeps working. Every story it has already told stays, and playing one is free forever \u2014 your child presses the button and says \u201cagain\u201d, or names it: \u201cthe one about the dragon\u201d. Only new stories pause until there is a plan again, and the cube says so and offers a story it already has, by name, rather than going quiet.",
+    a: "The owl keeps working. Every story it has already told stays, and playing one is free forever \u2014 your child presses the button and says \u201cagain\u201d, or names it: \u201cthe one about the dragon\u201d. Only new stories pause until there is a plan again, and the owl says so and offers a story it already has, by name, rather than going quiet.",
   },
   {
     q: "Can I delete everything?",

@@ -59,7 +59,7 @@ export function SignInForm({ token }: { token: string }) {
         <PageIntro
           eyebrow="Sign in"
           title="You're signed in"
-          lede="Head to the chat and ask about your cube — you will not need to sign in again in this tab."
+          lede="Head to the chat and ask about your owl — you will not need to sign in again in this tab."
         />
         <Section>
           <div className="mx-auto max-w-md text-center">

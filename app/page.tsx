@@ -8,22 +8,19 @@ import { WaitlistForm } from "@/components/waitlist-form";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
-function Cube() {
+function Owl() {
   return (
-    <div className="cube-scene" aria-hidden="true">
-      <div className="cube">
-        <div className="face face-top">
-          <div className="ring">
-            <BrandMark className="size-16 text-accent" face="#262d6e" />
-          </div>
-        </div>
-        <div className="face face-back" />
-        <div className="face face-bottom" />
-        <div className="face face-left" />
-        <div className="face face-right" />
-        <div className="face face-front" />
-      </div>
-      <div className="cube-shadow" />
+    <div className="owl-scene">
+      <div className="owl-moon" aria-hidden="true" />
+      {/* A photograph of the real owl, with its background taken away. */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        className="owl"
+        src="/owl-navy.webp"
+        alt="The Talepuff owl: a navy-blue head with big orange eyes on a yellow, orange and red body"
+        width={587}
+        height={934}
+      />
     </div>
   );
 }
@@ -35,7 +32,7 @@ export default function Home() {
       <section className="sky">
         <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-6 pt-16 pb-20 sm:pt-24 sm:pb-28 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <p className="mb-4 text-sm font-semibold tracking-[0.2em] text-accent uppercase">A bedtime story cube</p>
+            <p className="mb-4 text-sm font-semibold tracking-[0.2em] text-accent uppercase">A bedtime story owl</p>
             <h1 className="text-5xl font-bold tracking-tight sm:text-7xl">
               Press. Wish.
               <br />
@@ -55,7 +52,7 @@ export default function Home() {
             </p>
           </div>
           <div className="relative">
-            <Cube />
+            <Owl />
             <p className="mt-2 text-center text-lg font-medium text-text/90">&ldquo;A story about a dragon who is scared of the dark.&rdquo;</p>
             <p className="mt-1 text-center text-sm text-muted">A story is on its way…</p>
           </div>
@@ -98,7 +95,7 @@ export default function Home() {
       <Section tone="raised">
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Five voices. Your child picks one by ear.</h2>
         <p className="mt-4 max-w-2xl text-lg text-muted">
-          Press the small button on the front and the cube plays each voice in turn, a short sample each. Stop on the one your child likes and the cube keeps it. Change it any time from the app.
+          Press the small storyteller button and the owl plays each voice in turn, a short sample each. Stop on the one your child likes and the owl keeps it. Change it any time from the app.
         </p>
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {storytellers.map((s) => (
@@ -120,14 +117,14 @@ export default function Home() {
           <div>
             <h2 className="text-3xl font-bold tracking-tight">One plan for the whole family</h2>
             <p className="mt-4 text-muted">
-              ${plan.monthly} a month or ${plan.yearly} a year. Up to {plan.children} children and {plan.cubes} cubes, {plan.newStoriesPerChildPerNight} new stories per child every night, replays always free. The first {plan.trialDays} days are free from the first story, and if you stop, every story you already have stays.
+              ${plan.monthly} a month or ${plan.yearly} a year. Up to {plan.children} children and {plan.cubes} owls, {plan.newStoriesPerChildPerNight} new stories per child every night, replays always free. The first {plan.trialDays} days are free from the first story, and if you stop, every story you already have stays.
             </p>
             <Link href="/pricing" className="mt-5 inline-block font-semibold text-accent underline underline-offset-4">
               See pricing
             </Link>
           </div>
           <div>
-            <h3 className="text-xl font-semibold">The cube is coming. Be first to know.</h3>
+            <h3 className="text-xl font-semibold">The owl is coming. Be first to know.</h3>
             <p className="mt-2 mb-5 text-muted">One email when it ships. Nothing else, ever.</p>
             <WaitlistForm />
           </div>

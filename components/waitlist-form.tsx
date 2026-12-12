@@ -36,7 +36,7 @@ export function WaitlistForm() {
   if (state === "done") {
     return (
       <p className="rounded-xl2 border border-line bg-panel p-5 font-semibold">
-        You are on the list. We will write when cubes ship, and not before.
+        You are on the list. We will write when owls ship, and not before.
       </p>
     );
   }

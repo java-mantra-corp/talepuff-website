@@ -35,7 +35,7 @@ function PlanCard({ title, price, per, note, href }: { title: string; price: str
 export default function Pricing() {
   const included = [
     `Up to ${plan.children} children, each with their own age, voice and library`,
-    `Up to ${plan.cubes} cubes on one plan, for two bedrooms or two homes`,
+    `Up to ${plan.cubes} owls on one plan, for two bedrooms or two homes`,
     `${plan.newStoriesPerChildPerNight} new stories per child every night`,
     "Unlimited replays of every story ever told",
     "The parent app: every story that was told, each child's voice, and deletion when you say so",
@@ -61,20 +61,20 @@ export default function Pricing() {
           ))}
         </ul>
         <p className="mt-8 max-w-2xl text-sm text-muted">
-          When a trial ends without a plan, the cube keeps working: every story already in your library still plays, and only new stories pause. The cube says so in a sentence, and on the first days after that it adds a short note for the grown-ups, once a day. It never asks your child to do anything about it.
+          When a trial ends without a plan, the owl keeps working: every story already in your library still plays, and only new stories pause. The owl says so in a sentence, and on the first days after that it adds a short note for the grown-ups, once a day. It never asks your child to do anything about it.
         </p>
       </Section>
       <Section tone="raised">
         <div className="grid gap-10 lg:grid-cols-2">
           <div>
-            <h2 className="text-3xl font-bold tracking-tight">The cube</h2>
+            <h2 className="text-3xl font-bold tracking-tight">The owl</h2>
             <p className="mt-3 text-muted">
-              The price of the cube itself will be announced when it ships. It is a one-time purchase, sold separately from the plan, with a 30-day return window.
+              The price of the owl itself will be announced when it ships. It is a one-time purchase, sold separately from the plan, with a 30-day return window.
             </p>
           </div>
           <div id="waitlist">
             <h3 className="text-xl font-bold">Tell me when it ships</h3>
-            <p className="mt-2 mb-5 text-muted">One email, when there is a cube to buy.</p>
+            <p className="mt-2 mb-5 text-muted">One email, when there is an owl to buy.</p>
             <WaitlistForm />
           </div>
         </div>

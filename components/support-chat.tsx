@@ -232,7 +232,7 @@ export function SupportChat() {
       <div className="rounded-xl2 border border-line bg-panel p-6">
         <h3 className="text-xl font-bold">The chat is not open yet</h3>
         <p className="mt-2 text-muted">
-          We have not switched it on. Nothing is wrong with your cube.
+          We have not switched it on. Nothing is wrong with your owl.
         </p>
         <div className="mt-4">
           <EmailInstead lead="In the meantime," />
@@ -327,7 +327,7 @@ export function SupportChat() {
         <div className="rounded-xl2 border border-line bg-panel p-6">
           <h3 className="text-xl font-bold">Sign in with a password</h3>
           <p className="mt-2 text-sm text-muted">
-            The same email and password you use in the app. We look at your own cubes and
+            The same email and password you use in the app. We look at your own owls and
             plan while we answer, and never at what your child asked for.
           </p>
           <form onSubmit={signIn} className="mt-5 flex flex-col gap-3">
@@ -398,10 +398,10 @@ export function SupportChat() {
 
     return (
       <div className="rounded-xl2 border border-line bg-panel p-6">
-        <h3 className="text-xl font-bold">Ask about your cube</h3>
+        <h3 className="text-xl font-bold">Ask about your owl</h3>
         <p className="mt-2 text-sm text-muted">
           Enter your email and we will send a link that signs you in &mdash; no password to
-          remember. Once you are in, we can look at your own cubes and plan while we answer.
+          remember. Once you are in, we can look at your own owls and plan while we answer.
           We never see what your child asked for; that is yours, and no part of this chat
           can reach it.
         </p>
@@ -452,7 +452,7 @@ export function SupportChat() {
   return (
     <div className="rounded-xl2 border border-line bg-panel p-6">
       <div className="flex items-baseline justify-between gap-4">
-        <h3 className="text-xl font-bold">Ask about your cube</h3>
+        <h3 className="text-xl font-bold">Ask about your owl</h3>
         <button
           onClick={signOut}
           className="text-sm text-muted underline hover:text-text"
@@ -470,9 +470,9 @@ export function SupportChat() {
       >
         {said.length === 0 ? (
           <p className="text-sm text-muted">
-            Tell us what is happening. We can check whether your cube has reached us, how
+            Tell us what is happening. We can check whether your owl has reached us, how
             your plan stands, and send a fresh verification email. Anything that changes
-            money or removes a cube goes to a person first &mdash; we will say so, and
+            money or removes an owl goes to a person first &mdash; we will say so, and
             they will come back to you.
           </p>
         ) : null}
@@ -518,7 +518,7 @@ export function SupportChat() {
           maxLength={MAX_MESSAGE}
           value={draft}
           onChange={(event) => setDraft(event.target.value)}
-          placeholder="The cube stopped talking after we moved house…"
+          placeholder="The owl stopped talking after we moved house…"
           className="rounded-xl2 border border-line bg-white/5 px-5 py-3 text-text placeholder:text-muted/70 outline-none focus:border-accent focus:ring-2 focus:ring-accent/40"
         />
         <div className="flex items-center justify-between gap-4">

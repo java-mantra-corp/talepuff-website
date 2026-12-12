@@ -80,17 +80,17 @@ export function StatusBoard() {
     ok: {
       dot: "#4ccf9f",
       title: "All systems normal",
-      lede: "Talepuff is up and telling stories. If your cube is quiet, it is almost always the house Wi-Fi changing — set the cube up again from the app.",
+      lede: "Talepuff is up and telling stories. If your owl is quiet, it is almost always the house Wi-Fi changing — set the owl up again from the app.",
     },
     paused: {
       dot: "#ffb454",
       title: "New stories are paused on our side",
-      lede: "We can't make new stories right now, and our team has been told. Your cube is fine: press it and it will play a story it already knows. Nothing needs doing at home, and new stories will be back without you changing anything.",
+      lede: "We can't make new stories right now, and our team has been told. Your owl is fine: press it and it will play a story it already knows. Nothing needs doing at home, and new stories will be back without you changing anything.",
     },
     degraded: {
       dot: "#ffb454",
       title: "We're looking into a problem",
-      lede: "Something on our side is not fully healthy and our team is on it. Your stories may be slow or unavailable for a short while. Nothing is wrong with your cube.",
+      lede: "Something on our side is not fully healthy and our team is on it. Your stories may be slow or unavailable for a short while. Nothing is wrong with your owl.",
     },
     unreachable: {
       dot: "#ff8a80",

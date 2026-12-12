@@ -4,7 +4,7 @@ import { PageIntro, PageShell, Section } from "@/components/page-shell";
 
 export const metadata: Metadata = {
   title: "Privacy for parents",
-  description: "What the cube hears, what Talepuff keeps, for how long, and how to delete it. In plain words.",
+  description: "What the owl hears, what Talepuff keeps, for how long, and how to delete it. In plain words.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -13,14 +13,14 @@ export default function PrivacyForParents() {
     <PageShell>
       <PageIntro
         eyebrow="For parents"
-        title="What the cube hears, and what happens to it"
+        title="What the owl hears, and what happens to it"
         lede="This page is the plain-words version. The legal version is the privacy policy, and the two say the same thing."
       />
       <Section>
         <div className="prose-tp mx-auto max-w-3xl">
           <h2>The microphone</h2>
           <p>
-            The microphone is off until the button is pressed. After a press it records for eight seconds, sends that audio to Talepuff to be turned into words, and the audio is discarded. There is no wake word and nothing listens in between presses. The cube cannot be turned into a listening device by us or by anyone else, because the microphone is not wired to be on.
+            The microphone is off until the button is pressed. After a press it records for eight seconds, sends that audio to Talepuff to be turned into words, and the audio is discarded. There is no wake word and nothing listens in between presses. The owl cannot be turned into a listening device by us or by anyone else, because the microphone is not wired to be on.
           </p>
           <h2>What we keep, and for how long</h2>
           <table>
@@ -61,15 +61,15 @@ export default function PrivacyForParents() {
           </table>
           <h2>Consent, because it is your child</h2>
           <p>
-            Before the first story you give consent in the app, once, with your account. You can withdraw it in the app at any time; the cube then declines new stories until consent is given again. This is how Talepuff meets the Children&rsquo;s Online Privacy Protection Act (COPPA) in the United States. We collect only what a story and a family&rsquo;s library need: a first name, an age and the request itself.
+            Before the first story you give consent in the app, once, with your account. You can withdraw it in the app at any time; the owl then declines new stories until consent is given again. This is how Talepuff meets the Children&rsquo;s Online Privacy Protection Act (COPPA) in the United States. We collect only what a story and a family&rsquo;s library need: a first name, an age and the request itself.
           </p>
           <h2>Who sees your child&rsquo;s words</h2>
           <p>
-            The request is sent to an AI provider to be transcribed and to write the story, together with your child&rsquo;s age, under a contract that forbids using it to train their models. The story is written without your child&rsquo;s first name, unless they say it to the cube. No advertising company ever sees it. Nobody at Talepuff reads requests unless you ask us to look into a problem. If you write to our support chat, the assistant that answers you runs at an AI provider too; to answer, it can look up your child&rsquo;s first name, age and chosen voice, and never what your child asked for.
+            The request is sent to an AI provider to be transcribed and to write the story, together with your child&rsquo;s age, under a contract that forbids using it to train their models. The story is written without your child&rsquo;s first name, unless they say it to the owl. No advertising company ever sees it. Nobody at Talepuff reads requests unless you ask us to look into a problem. If you write to our support chat, the assistant that answers you runs at an AI provider too; to answer, it can look up your child&rsquo;s first name, age and chosen voice, and never what your child asked for.
           </p>
           <h2>What is checked</h2>
           <p>
-            Every request and every story passes five layers of checks before a word is spoken: on what was asked, on what was written, sentence by sentence as it is read, on the rules every story keeps, and a last check on the voice itself. If a request should not be a story, the cube says so and asks for another idea.
+            Every request and every story passes five layers of checks before a word is spoken: on what was asked, on what was written, sentence by sentence as it is read, on the rules every story keeps, and a last check on the voice itself. If a request should not be a story, the owl says so and asks for another idea.
           </p>
           <h2>Deleting everything</h2>
           <p>

@@ -10,10 +10,10 @@ export const metadata: Metadata = {
 };
 
 const setup = [
-  { title: "Scan the card in the box", body: "The app reads the cube's serial and its one-time code. Nothing to type." },
-  { title: "Plug the cube in", body: "In about half a minute its light pulses and it says it is ready to be set up." },
-  { title: "Pick your Wi-Fi", body: "The app shows the networks the cube can see. Choose yours and type the password once. The cube keeps it; your phone does not." },
-  { title: "Add your child", body: "In the app, give a first name and an age. Then hand the cube over. That is the whole setup." },
+  { title: "Scan the card in the box", body: "The app reads the owl's serial and its one-time code. Nothing to type." },
+  { title: "Plug the owl in", body: "In about half a minute its light pulses and it says it is ready to be set up." },
+  { title: "Pick your Wi-Fi", body: "The app shows the networks the owl can see. Choose yours and type the password once. The owl keeps it; your phone does not." },
+  { title: "Add your child", body: "In the app, give a first name and an age. Then hand the owl over. That is the whole setup." },
 ];
 
 export default function HowItWorks() {
@@ -22,7 +22,7 @@ export default function HowItWorks() {
       <PageIntro
         eyebrow="How it works"
         title="Two minutes to set up. Four touches at bedtime."
-        lede="Everything a child does happens on the cube. Everything a parent decides happens in the app."
+        lede="Everything a child does happens on the owl. Everything a parent decides happens in the app."
       />
       <Section tone="raised">
         <h2 className="text-3xl font-bold tracking-tight">Setup, once</h2>
@@ -47,13 +47,13 @@ export default function HowItWorks() {
         <h2 className="text-3xl font-bold tracking-tight">What happens in the two seconds before the story</h2>
         <div className="prose-tp mt-6 max-w-3xl">
           <p>
-            The cube sends your child&rsquo;s eight seconds of speech to Talepuff&rsquo;s servers, where it is turned into words and the recording is discarded. The words are checked. A story is written for that request, for your child&rsquo;s age and in the style of the voice they chose, and it is checked again, sentence by sentence, before the voice reads it. The first sentence usually arrives in two to three seconds; the rest follows as it is spoken.
+            The owl sends your child&rsquo;s eight seconds of speech to Talepuff&rsquo;s servers, where it is turned into words and the recording is discarded. The words are checked. A story is written for that request, for your child&rsquo;s age and in the style of the voice they chose, and it is checked again, sentence by sentence, before the voice reads it. The first sentence usually arrives in two to three seconds; the rest follows as it is spoken.
           </p>
           <p>
-            Every story is kept in your family&rsquo;s library. Ask for &ldquo;the one about the dragon&rdquo; tomorrow and the cube plays it back, for free and instantly. Each story is whole: it ends with &ldquo;The end&rdquo;, and the next night begins with whatever your child asks for.
+            Every story is kept in your family&rsquo;s library. Ask for &ldquo;the one about the dragon&rdquo; tomorrow and the owl plays it back, for free and instantly. Each story is whole: it ends with &ldquo;The end&rdquo;, and the next night begins with whatever your child asks for.
           </p>
           <p>
-            The cube needs your home Wi-Fi for every story, new or replayed: stories are kept in your library on Talepuff&rsquo;s servers, and none are stored on the cube. If your internet is down, the cube cannot tell a story until it is back. If our own story maker has trouble while your internet is fine, the cube plays a story from your library, or one of a few ready-made ones, instead.
+            The owl needs your home Wi-Fi for every story, new or replayed: stories are kept in your library on Talepuff&rsquo;s servers, and none are stored on the owl. If your internet is down, the owl cannot tell a story until it is back. If our own story maker has trouble while your internet is fine, the owl plays a story from your library, or one of a few ready-made ones, instead.
           </p>
         </div>
       </Section>
