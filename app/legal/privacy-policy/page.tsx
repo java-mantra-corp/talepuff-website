@@ -5,13 +5,13 @@ export const metadata: Metadata = { title: "Privacy policy", alternates: { canon
 
 export default function PrivacyPolicy() {
   return (
-    <LegalDoc title="Privacy policy" effective="11 December 2026 (version 2026-12-11)">
+    <LegalDoc title="Privacy policy" effective="12 December 2026 (version 2026-12-12)">
       <p>
-        This policy explains what Java Mantra Corp (&ldquo;Talepuff&rdquo;, &ldquo;we&rdquo;) collects when you use the Talepuff cube, the Talepuff app and talepuff.com, why, and what you can do about it. The plain-words summary for parents is at /privacy and is part of this policy.
+        This policy explains what Java Mantra Corp (&ldquo;Talepuff&rdquo;, &ldquo;we&rdquo;) collects when you use the Talepuff owl (the story device, which the app and earlier versions of this policy call the &ldquo;cube&rdquo;), the Talepuff app and talepuff.com, why, and what you can do about it. The plain-words summary for parents is at /privacy and is part of this policy.
       </p>
       <h2>1. Who this is for</h2>
       <p>
-        Talepuff is bought and set up by a parent or guardian (&ldquo;you&rdquo;). It is used by children. We know that, and we treat every request made through a cube as a child&rsquo;s data.
+        Talepuff is bought and set up by a parent or guardian (&ldquo;you&rdquo;). It is used by children. We know that, and we treat every request made through an owl as a child&rsquo;s data.
       </p>
       <h2>2. What we collect</h2>
       <ul>
@@ -19,7 +19,7 @@ export default function PrivacyPolicy() {
         <li><strong>Child profile:</strong> a first name or nickname, an age, a time zone, a chosen voice and, only if you choose to tell us in the app, whether they are called she, he or they. We never ask for a surname, a photo, a birthday or a location.</li>
         <li><strong>Requests:</strong> the words a child says after pressing the button, produced by transcribing up to eight seconds of audio. The audio itself is discarded after transcription and is never stored.</li>
         <li><strong>Stories:</strong> the text, title and narration we generate in response, kept as your family&rsquo;s library.</li>
-        <li><strong>Device data:</strong> the cube&rsquo;s serial, firmware version, when it was last online, and the name you give it, if you give it one.</li>
+        <li><strong>Device data:</strong> the owl&rsquo;s serial, firmware version, when it was last online, and the name you give it, if you give it one.</li>
         <li><strong>Preferences:</strong> your family&rsquo;s settings: music, sleep sounds, whether stories of faith are told, and which version of the terms you accepted.</li>
         <li><strong>Payment:</strong> handled by our payment provider; we receive the plan status and the last four digits of a card, never the number.</li>
         <li><strong>Website:</strong> if you join the waitlist, your email address. We use privacy-respecting analytics without cookies.</li>
@@ -37,7 +37,7 @@ export default function PrivacyPolicy() {
       </ul>
       <h2>5. Who we share it with</h2>
       <p>
-        Requests, story text and your child&rsquo;s age are processed by an AI service provider under terms that forbid using them to train models. A story is written without your child&rsquo;s first name, unless your child says it to the cube. If you write to our support chat, the assistant that answers you runs at an AI service provider under the same terms; to answer, it can look up your account and your cube and, for each child, their first name, age and chosen voice, how many stories they have had and the date of the last one. It cannot look up what your child asked for or what a story said. Narration audio is stored with a cloud storage provider. Payments are processed by our payment provider. Each is bound by contract to use the data only to provide the service to us. We share data with nobody else, except where the law requires.
+        Requests, story text and your child&rsquo;s age are processed by an AI service provider under terms that forbid using them to train models. A story is written without your child&rsquo;s first name, unless your child says it to the owl. If you write to our support chat, the assistant that answers you runs at an AI service provider under the same terms; to answer, it can look up your account and your owl and, for each child, their first name, age and chosen voice, how many stories they have had and the date of the last one. It cannot look up what your child asked for or what a story said. Narration audio is stored with a cloud storage provider. Payments are processed by our payment provider. Each is bound by contract to use the data only to provide the service to us. We share data with nobody else, except where the law requires.
       </p>
       <h2>6. How long we keep it</h2>
       <ul>
@@ -54,7 +54,7 @@ export default function PrivacyPolicy() {
       </p>
       <h2>8. Security</h2>
       <p>
-        All traffic between the cube, the app and our servers is encrypted. The cube holds only a token for its own account, never an API key or a password. Passwords are hashed. Our staff do not read a child&rsquo;s words except to investigate a problem you have raised or a refusal our safety checks made, and then only under a support case that records who looked and why.
+        All traffic between the owl, the app and our servers is encrypted. The owl holds only a token for its own account, never an API key or a password. Passwords are hashed. Our staff do not read a child&rsquo;s words except to investigate a problem you have raised or a refusal our safety checks made, and then only under a support case that records who looked and why.
       </p>
       <h2>9. Changes</h2>
       <p>We will email account holders before any change that affects children&rsquo;s data, and we will never make a change that reduces a child&rsquo;s protection retroactively.</p>

@@ -40,6 +40,10 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-line">
+        {/* The FCC's own words for a device shown before it is authorized (47 CFR 2.803). They go when the owl has its FCC ID. */}
+        <p className="mx-auto max-w-6xl px-6 pt-5 text-sm text-muted">
+          This device has not been authorized as required by the rules of the Federal Communications Commission. This device is not, and may not be, offered for sale or lease, or sold or leased, until authorization is obtained.
+        </p>
         <p className="mx-auto max-w-6xl px-6 py-5 text-xs text-muted/80">
           © {new Date().getFullYear()} {COMPANY}. Talepuff is a trademark of {COMPANY}. Not affiliated with any board game or card product of a similar name.
         </p>

@@ -5,9 +5,9 @@ export const metadata: Metadata = { title: "Delete your account", alternates: { 
 
 export default function DeleteAccount() {
   return (
-    <LegalDoc title="Delete your Talepuff account" effective="9 December 2026">
+    <LegalDoc title="Delete your Talepuff account" effective="12 December 2026">
       <p>
-        This page is for the Talepuff app and the Talepuff cube, published by Java Mantra Corp. It says how to delete your account and what is kept with it, and what happens when you do.
+        This page is for the Talepuff app and the Talepuff owl (the story device, which the app calls a &ldquo;cube&rdquo;), published by Java Mantra Corp. It says how to delete your account and what is kept with it, and what happens when you do.
       </p>
       <h2>In the app</h2>
       <p>
@@ -26,7 +26,7 @@ export default function DeleteAccount() {
         <li>What a story cost us, with your account and your child taken off it, for up to 400 days.</li>
         <li>The words of a request that our safety checks refused, with your account and your child taken off them.</li>
         <li>Records of payments, for as long as tax law requires.</li>
-        <li>Your cubes stay yours: they are detached from the account and can be set up again, by you or by whoever you pass them on to.</li>
+        <li>Your owls stay yours: they are detached from the account and can be set up again, by you or by whoever you pass them on to.</li>
       </ul>
       <h2>To delete less than everything</h2>
       <p>

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Java Mantra Corp", url: "https://javamantra.com" }],
   creator: "Java Mantra Corp",
   publisher: "Java Mantra Corp",
-  keywords: ["bedtime stories", "story cube", "screen-free", "kids", "storyteller", "Talepuff"],
+  keywords: ["bedtime stories", "story owl", "screen-free", "kids", "storyteller", "Talepuff"],
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Talepuff, a bedtime story cube" }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Talepuff, a bedtime story owl" }],
   },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/og.png"] },
   robots: { index: true, follow: true },
